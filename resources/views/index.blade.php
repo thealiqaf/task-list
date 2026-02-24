@@ -1,8 +1,8 @@
-<h1>
-    Kitty's tasks.
-</h1>
+@extends('layouts.app')
 
-<div>
+@section('title', 'Kitty's tasks')
+
+@section('content')
     <!-- @if(count($tasks)) -->
         @forelse($tasks as $task)
             <div><a href="{{ route('tasks.show', ['id' => $task->id]) }}">{{ $task->title }}</a></div>
@@ -10,4 +10,4 @@
             <div>There are no tasks!</div>
         @endforelse
     <!-- @endif -->
-</div>
+@endsection
