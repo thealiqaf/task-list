@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Kitty's tasks')
+@section('title', 'Kittys tasks')
 
 @section('content')
     <!-- @if(count($tasks)) -->
